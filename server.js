@@ -77,7 +77,7 @@ app.post("/login", async (req, res) => {
  return res.status(400).json({ msg: "invalid password" });
 
 
- // const authCode= buffer.from (user._id.toString()).toString("base64");
+ 
 
  res.status(200).json({
  msg: "login successful",
